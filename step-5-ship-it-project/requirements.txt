@@ -1,0 +1,14 @@
+# Core Agent Frameworks
+google-genai
+smolagents
+crewai
+langgraph
+
+# UI & Web
+streamlit
+gradio
+
+# Utilities
+python-dotenv
+requests
+pydantic
